@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node bin/claude-bridge.js --help)",
+      "Bash(node bin/claude-bridge.js export)",
+      "Bash(node bin/claude-bridge.js import \"Test memory: claude-bridge v1.0 created on 2026-04-17\")",
+      "Bash(node bin/claude-bridge.js import \"Updated memory: claude-bridge v1.0 - idempotent test\")",
+      "Bash(node -e ' *)",
+      "Bash(node bin/claude-bridge.js export --dry-run)",
+      "Bash(node bin/claude-bridge.js list)",
+      "Bash(cat -v \"C:/Users/LiKun/.claude/bridge/exports/2026-04-17-17-48.md\")",
+      "Bash(node -e \"import\\('fs'\\).then\\(\\({readFileSync}\\)=>process.stdout.write\\(readFileSync\\('C:/Users/LiKun/.claude/bridge/exports/' + require\\('fs'\\).readdirSync\\('C:/Users/LiKun/.claude/bridge/exports/'\\).sort\\(\\).at\\(-1\\)\\)\\)\\)\")"
+    ]
+  }
+}
